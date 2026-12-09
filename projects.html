@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(2, 2, 53);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 90px;
+            background-color: rgb(7, 7, 58);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(158, 104, 209);
+            font-size: 1.03rem;
+        }
+
+        main hr {
+            border: 0;
+            background-color: rgb(51, 90, 154);
+            height: 1.2px;
+            margin: 40px 85px;
+        }
+
+        section h1 {
+            font-size: 1.9rem;
+        }
+
+        footer {
+            background-color: rgb(5, 9, 43);
+            height: 25vh;
+        }
+
+        .purple {
+            color: rgb(152, 100, 201);
+        }
+
+        .text-grey {
+            color: grey;
+        }
+
+        .projectsSection {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .projectsSection h1 {
+            text-align: center;
+            color: rgb(158, 104, 209);
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background-color: rgba(7, 7, 58, 0.8);
+            border-radius: 16px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(158, 104, 209, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(158, 104, 209, 0.2);
+        }
+
+        .project-card h2 {
+            color: rgb(158, 104, 209);
+            margin-bottom: 16px;
+            font-size: 1.5rem;
+        }
+
+        .project-card .description {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .project-info {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .project-info-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+
+        .project-info-label {
+            color: rgb(158, 104, 209);
+            font-weight: 600;
+            min-width: 100px;
+        }
+
+        .project-info-value {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .project-info-value a {
+            color: rgb(152, 100, 201);
+            text-decoration: none;
+        }
+
+        .project-info-value a:hover {
+            text-decoration: underline;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .project-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, rgb(158, 104, 209), rgb(120, 80, 180));
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(158, 104, 209, 0.4);
+        }
+
+        .project-btn.demo {
+            background: linear-gradient(135deg, rgb(51, 90, 154), rgb(30, 60, 120));
+        }
+
+        .project-btn.demo:hover {
+            box-shadow: 0 8px 20px rgba(51, 90, 154, 0.4);
+        }
+
+        .project-btn.placeholder {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            cursor: not-allowed;
+            opacity: 0.5;
+        }
+
+        .project-btn.placeholder:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+            list-style-type: none;
+        }
+
+        @media (max-width: 768px) {
+            .projectsSection {
+                margin: 40px auto;
+                padding: 0 15px;
+            }
+
+            .projectsSection h1 {
+                font-size: 2rem;
+            }
+
+            .project-card {
+                padding: 20px;
+            }
+
+            .footer {
+                padding: 20px 30px;
+            }
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratish - Projects</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Pratish's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/About">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/projects.html">Projects</a></li>
+                    <li><a href="/Contacts">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="projectsSection">
+            <h1>My Projects</h1>
+            <div class="projects-grid">
+                <!-- Project 1: SecureChat -->
+                <article class="project-card">
+                    <h2>SecureChat</h2>
+                    <p class="description">
+                        A secure messaging application with end-to-end encryption for private communication.
+                    </p>
+                    <div class="project-info">
+                        <div class="project-info-item">
+                            <span class="project-info-label">GitHub:</span>
+                            <span class="project-info-value">
+                                <a href="https://github.com/PratishChaudhary/SecureChat" target="_blank">github.com/PratishChaudhary/SecureChat</a>
+                            </span>
+                        </div>
+                        <div class="project-info-item">
+                            <span class="project-info-label">Demo Video:</span>
+                            <span class="project-info-value"><em>Coming soon</em></span>
+                        </div>
+                        <div class="project-info-item">
+                            <span class="project-info-label">Tech Stack:</span>
+                            <span class="project-info-value"><em>To be added</em></span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/PratishChaudhary/SecureChat" target="_blank" class="project-btn">View on GitHub</a>
+                        <a href="#" class="project-btn demo placeholder">Demo Video</a>
+                    </div>
+                </article>
+
+                <!-- Project 2: GraphPath -->
+                <article class="project-card">
+                    <h2>GraphPath</h2>
+                    <p class="description">
+                        A pathfinding visualizer demonstrating graph algorithms like BFS, DFS, Dijkstra, and A* for algorithm learning and visualization.
+                    </p>
+                    <div class="project-info">
+                        <div class="project-info-item">
+                            <span class="project-info-label">GitHub:</span>
+                            <span class="project-info-value">
+                                <a href="https://github.com/PratishChaudhary/GraphPath" target="_blank">github.com/PratishChaudhary/GraphPath</a>
+                            </span>
+                        </div>
+                        <div class="project-info-item">
+                            <span class="project-info-label">Demo Video:</span>
+                            <span class="project-info-value"><em>Coming soon</em></span>
+                        </div>
+                        <div class="project-info-item">
+                            <span class="project-info-label">Tech Stack:</span>
+                            <span class="project-info-value"><em>To be added</em></span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/PratishChaudhary/GraphPath" target="_blank" class="project-btn">View on GitHub</a>
+                        <a href="#" class="project-btn demo placeholder">Demo Video</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Pratish's Developer Portfolio</h3>
+            </div>
+            <div class="footer-second"></div>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+            </ul>
+            <div class="footer-third"></div>
+            <div class="footer-fourth"></div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -96,6 +96,122 @@
             color: grey;
         }
 
+        .aboutSection {
+            max-width: 80vw;
+            margin: 80px auto;
+            padding: 40px 20px;
+            background-color: rgba(7, 7, 58, 0.8);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+
+        .aboutSection h2 {
+            color: rgb(158, 104, 209);
+            margin-bottom: 24px;
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        .aboutSection h3 {
+            color: white;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .aboutSection .linkedin-link {
+            color: rgb(152, 100, 201);
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .aboutSection .linkedin-link:hover {
+            text-decoration: underline;
+        }
+
+        .contactSection {
+            max-width: 80vw;
+            margin: 60px auto;
+            padding: 40px 20px;
+            background-color: rgba(7, 7, 58, 0.8);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contactSection h2 {
+            color: rgb(158, 104, 209);
+            margin-bottom: 30px;
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        .contact-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 90vw;
+            margin: 0 auto;
+            gap: 30px;
+        }
+
+        .contact-item {
+            flex: 1 1 220px;
+            min-width: 200px;
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(158, 104, 209, 0.1);
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+
+        .contact-item .label {
+            color: rgb(158, 104, 209);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .contact-item .value {
+            color: white;
+            font-size: 1.1rem;
+            line-height: 1.4;
+        }
+
+        .contact-item a {
+            color: rgb(152, 100, 201);
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .about-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            margin-bottom: 16px;
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+
+        .about-content p strong {
+            color: rgb(158, 104, 209);
+        }
+
+        .about-content a {
+            color: rgb(152, 100, 201);
+            text-decoration: none;
+        }
+
+        .about-content a:hover {
+            text-decoration: underline;
+        }
+
         .secondSection {
             max-width: 80vw;
             margin: auto;
@@ -160,8 +276,8 @@
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/About">About</a></li>
-                    <li><a href="/">Services</a></li>
-                    <li><a href="/">Projects</a></li>
+                    <li><a href="/projects.html">Projects</a></li>
+                    <li><a href="https://www.linkedin.com/in/pratish-chaudhary-5b3122320/" target="_blank">LinkedIn&nbsp;&#8599;</a></li>
                     <li><a href="/Contacts">Contact Me</a></li>
                 </ul>
             </div>
@@ -177,6 +293,39 @@
             </div>
             <div class="rightSection">
                 <img src="bg.png" alt="img.jpg">
+            </div>
+        </section>
+        <!-- About Section -->
+        <section class="aboutSection">
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p><strong>Name:</strong> Pratish Chaudhary</p>
+                <p><strong>Education:</strong> Bachelors in Engineering, Computer Engineering at Kathmandu University</p>
+                <p><strong>GitHub:</strong> <a href="https://www.github.com/PratishChaudhary" target="_blank">@PratishChaudhary</a></p>
+                <p><strong>Email:</strong> <a href="mailto:pratishchaudhary123@gmail.com">pratishchaudhary123@gmail.com</a></p>
+                <h3>Certifications & Skills</h3>
+                <p><a href="https://www.linkedin.com/in/pratish-chaudhary-5b3122320/" target="_blank" class="linkedin-link">
+                    &#8599; Pratish Chaudhary on LinkedIn
+                </a></p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contactSection">
+            <h2>Contact Me</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="label">&#8599; LinkedIn</div>
+                    <div class="value"><a href="https://www.linkedin.com/in/pratish-chaudhary-5b3122320/" target="_blank">Pratish Chaudhary</a></div>
+                </div>
+                <div class="contact-item">
+                    <div class="label">&#9993; Email</div>
+                    <div class="value"><a href="mailto:pratishchaudhary123@gmail.com">pratishchaudhary123@gmail.com</a></div>
+                </div>
+                <div class="contact-item">
+                    <div class="label">&#128240; Phone</div>
+                    <div class="value">9769222252</div>
+                </div>
             </div>
         </section>
         <hr>
@@ -218,7 +367,7 @@
             <ul>
                 <li>Home</li>
                 <li>About</li>
-                <li>Services</li>
+                <li>Projects</li>
                 <li>Contact</li>
             </ul>
             <div class="footer-third"></div>
@@ -228,7 +377,7 @@
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script>
         var typed = new Typed('#element', {
-            strings: ['Dreamer', 'ML Enthusiast', 'AI Enthusiast'],
+            strings: ['Python Developer', 'ML Enthusiast', 'AI Enthusiast'],
             typeSpeed: 50,
         });
     </script>
